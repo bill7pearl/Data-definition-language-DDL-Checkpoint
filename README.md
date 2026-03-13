@@ -1,1 +1,1 @@
-# Data-definition-language-DDL-Checkpoint
+![Relational Model](https://i.imgur.com/aZeHhHe.png)
